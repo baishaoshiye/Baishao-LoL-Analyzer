@@ -6,7 +6,7 @@ Windows 桌面工具 · 中文界面 · 免费使用 · v1.0 Build 69
 
 ## 下载与运行
 
-从本仓库右侧 **Releases** 进入最新版本，在 Assets 中下载「白勺的英雄分析助手_v1.0_B69.zip」。GitHub 自动生成的 Source code 压缩包只包含展示资料。
+打开 [最新版下载页](https://github.com/baishaoshiye/Baishao-LoL-Analyzer/releases/latest)，在 Assets 中下载「Baishao-LoL-Analyzer_v1.0_B69.zip」。GitHub 自动生成的 Source code 压缩包只包含展示资料。
 
 1. 将整个 ZIP 解压到有写入权限的文件夹，双击「白勺的英雄分析助手.exe」。请保留 resources 文件夹。
 2. 选择全球或韩服、分路和段位。首次启动自动载入 16.22、16.23、16.24 的历史样本，可直接看梯度和查对位。
@@ -43,3 +43,4 @@ Windows 桌面工具 · 中文界面 · 免费使用 · v1.0 Build 69
 反馈问题请附上版本号、区服、段位、分路、英雄和复现步骤，截图请先遮挡私人信息。
 
 白勺的英雄分析助手 was created under Riot Games’ "Legal Jibber Jabber" policy using assets owned by Riot Games. Riot Games does not endorse or sponsor this project.
+
