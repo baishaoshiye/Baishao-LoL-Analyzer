@@ -1,0 +1,6 @@
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!images/
+!images/*.png
