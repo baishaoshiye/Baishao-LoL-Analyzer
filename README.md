@@ -2,9 +2,11 @@
 
 Windows 桌面工具 · 中文界面 · 免费使用 · v1.0 Build 69
 
-对面锁下诺手，你会选谁？先看自己所在段位的对位表现，再从熟悉的英雄里挑人。也可以把对线和终局分开看，研究哪些英雄常在线上打出优势，哪些英雄更容易赢下比赛。
+白勺的英雄分析助手是一款免费的英雄联盟数据分析工具。先看自己所在段位的对位表现，再从熟悉的英雄里挑人。也可以把对线和终局分开看，研究哪些英雄常在线上打出优势，哪些英雄更容易赢下比赛。
 
 ## 下载与运行
+
+[蓝奏云下载 Windows 版](https://wwbhg.lanzouv.com/iT6Pp4kglsrc)，提取码 **hb06**。蓝奏云与 GitHub 提供同一版本，文件名不同，任选一个即可。
 
 打开 [最新版下载页](https://github.com/baishaoshiye/Baishao-LoL-Analyzer/releases/latest)，在 Assets 中下载「Baishao-LoL-Analyzer_v1.0_B69.zip」。GitHub 自动生成的 Source code 压缩包只包含展示资料。
 
