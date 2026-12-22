@@ -1,10 +1,10 @@
 # 白勺的英雄分析助手
 
-Windows 桌面工具 · 中文界面 · 永久免费试用 · v1.0 Build 69
+Windows 桌面工具 · 中文界面 · 大众版永久免费使用 · v1.0 Build 69
 
 白勺的英雄分析助手是一款英雄联盟数据分析工具。先看自己所在段位的对位表现，再从熟悉的英雄里挑人。也可以把对线和终局分开看，研究哪些英雄常在线上打出优势，哪些英雄更容易赢下比赛。
 
-[软件下载官网](https://baishaoshiye.github.io/)　·　[B 站完整介绍](https://www.bilibili.com/video/BV1eQSNz2EwG/)　·　[抖音快速了解](https://www.douyin.com/video/7721980691650530598)
+[B 站完整介绍](https://www.bilibili.com/video/BV1eQSNz2EwG/)　·　[抖音快速了解](https://www.douyin.com/video/7721980691650530598)
 
 ## 下载与运行
 
